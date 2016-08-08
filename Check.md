@@ -32,3 +32,13 @@ export HTTP_PROXY HTTPS_PROXY FTP_PROXY http_proxy https_proxy ftp_proxy
 # mkdir /mnt/vol
 # mkfs.ext4 /dev/vdb
 # mount /dev/vdb /mnt/vol/
+
+
+
+
+# adduser stack
+# passwd stack
+Changing password for user stack.
+New password: 
+passwd: all authentication tokens updated successfully.
+# echo "stack ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
